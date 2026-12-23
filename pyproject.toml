@@ -43,7 +43,7 @@ dynamic = ["version"]
 
 [project.optional-dependencies]
 dev = [
-    "ruff",
+    "ruff==0.15.22",
     "pytest",
     "datamodel-code-generator",
     "pre-commit"
